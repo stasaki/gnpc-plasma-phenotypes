@@ -2,7 +2,7 @@
 
 Analysis code for:
 
-> Tasaki S, de Paiva Lopes K, Vialle RA, Ng B, Gaiteri C, The Global Neurodegeneration Proteomics Consortium (GNPC), Bennett DA. *Fusing depth and breadth in plasma proteomics to scale deep Alzheimer's phenotyping to global cohorts.*
+> Tasaki S, de Paiva Lopes K, Vialle RA, Ng B, Gaiteri C, The Global Neurodegeneration Proteomics Consortium (GNPC), Bennett DA. *Fusing depth and breadth in plasma proteomics to scale deep Alzheimer's phenotyping to global cohorts.* Nat. Aging (2026). <https://doi.org/10.1038/s43587-026-01280-2>
 
 ## Data
 
@@ -56,6 +56,11 @@ Results go to `<project>/output/`, one subfolder per step, with logs in `output/
 - speakeasyR 0.1.7: clustering of risk attribution profiles
 
 The phenotype prediction models (Python, TabPFN) are at <https://github.com/stasaki/tabpfn-pipeline>.
+
+## Related resources
+
+- Results browser (model performance, key proteins and GNPC summaries for all 102 phenotypes): <https://www.radc.rush.edu/projects/blood-phenome/index.htm>
+- Released prediction models: <https://huggingface.co/deep-plasma-phenotyping>
 
 ## License
 
